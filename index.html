@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071719">
+  <meta name="referrer" content="no-referrer">
+  <title data-zh="雾港余昼 · 第一人称生存游戏">Low Tide: Last Light · First-person survival</title>
+  <meta name="description" content="Low Tide: Last Light is a first-person survival game in development for iPhone and iPad. Play solo in a coastal city, follow a child's trail and find a way to the lighthouse.">
+  <link rel="icon" href="sun.svg">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body class="home">
+  <header>
+    <a class="brand" href="index.html" aria-label="Low Tide: Last Light" data-label="雾港余昼">
+      <img src="sun.svg" width="54" height="34" alt="">
+      <span>Wugang</span>
+    </a>
+    <nav>
+      <a href="support.html" data-zh="支持">Support</a>
+      <a href="privacy.html" data-zh="隐私">Privacy</a>
+      <a class="locale" hreflang="zh-Hans" href="?lang=zh-Hans"><span data-zh="English">简体中文</span></a>
+    </nav>
+  </header>
+  <main class="stage">
+    <div class="scenery" aria-hidden="true">
+      <img class="active" src="park.jpg" alt="" fetchpriority="high">
+      <img src="camp.jpg" alt="" fetchpriority="low">
+      <img src="beacon.jpg" alt="" fetchpriority="low">
+    </div>
+    <section class="story">
+      <p class="kicker" data-zh="第一人称单人生存">First-person survival</p>
+      <h1 data-zh="雾港余昼">Low Tide<span class="subtitle">Last Light</span></h1>
+      <p class="intro" data-zh="摩天轮停了，蓝色车厢里的小女孩还在数数。躲开街上的感染者，沿着她留下的线索，穿过这座海港。">A girl left a message beneath the Ferris wheel. Dodge the infected, find shelter and follow her trail across a city by the sea.</p>
+      <a href="Media/LowTide-LastBus.mp4" id="watch" aria-haspopup="dialog">
+        <svg width="16" height="18" viewBox="0 0 16 18" fill="currentColor" aria-hidden="true"><path d="M2 1 15 9 2 17Z"/></svg>
+        <span data-zh="观看预告">Watch teaser</span><small>0:28</small>
+      </a>
+      <p class="status" data-zh="iPhone 和 iPad 版开发中 · 免费，无内购">In development for iPhone and iPad · Free, no in-app purchases</p>
+    </section>
+    <div class="foot">
+      <div class="gallery">
+        <button id="prev" aria-label="Previous scene" data-label="上一处场景">←</button>
+        <button id="next" aria-label="Next scene" data-label="下一处场景">→</button>
+        <span aria-live="polite" aria-atomic="true">
+          <span id="counter">01</span><span class="divider">/ 03</span>
+          <span id="caption" data-zh="望潮乐园">Harborview Park</span>
+        </span>
+      </div>
+      <span class="source" data-zh="Windows 开发版画面">Windows preview footage</span>
+    </div>
+  </main>
+  <dialog aria-labelledby="trailer-title">
+    <div class="player-bar">
+      <h2 id="trailer-title" data-zh="末班车 · 游戏预告">Last Bus · Gameplay teaser</h2>
+      <button id="close" aria-label="Close trailer" data-label="关闭预告" autofocus>×</button>
+    </div>
+    <video controls playsinline preload="none" poster="Media/LowTide-LastBus-cover.png" src="Media/LowTide-LastBus.mp4"></video>
+    <div class="player-bar">
+      <small data-zh="Windows 开发版实录 · 尚未上线">Windows gameplay · Unreleased</small>
+      <button id="captions" aria-pressed="false" data-zh="简体中文字幕">Chinese subtitles</button>
+    </div>
+  </dialog>
+</body>
+</html>
