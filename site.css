@@ -33,6 +33,7 @@ h1,h2{font:400 1rem/1.04 var(--book)}
 #watch:hover{background:#ffc8a4}
 #watch small{border-left:1px solid #1529284d;padding-left:1rem;font-weight:500;font-variant-numeric:tabular-nums}
 .status{color:#d3dddb;font-size:.92rem}
+.rating{color:#b8cac9;font-size:.78rem;margin-top:.4rem}
 .foot{padding:1.4rem 0 2rem;border-top:1px solid var(--line);gap:.8rem}
 .gallery{gap:.65rem}
 .gallery button,#close{width:2.95rem;height:2.95rem;border-radius:50%;border:1px solid #dddaca61;font:400 1.35rem/1 Georgia,serif}
