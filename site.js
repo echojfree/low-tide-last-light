@@ -27,6 +27,33 @@ if ($('.stage')) {
   $('#prev').onclick = () => show(-1)
   $('#next').onclick = () => show(1)
 
+  const captionsByScene = {
+    street: ['A bicycle waits across the road. Smoke rises ahead.', '马路对面停着一辆自行车，前方升起浓烟。'],
+    interior: ['The doors are shut. The kitchen light is still on.', '门窗都关好了，厨房的灯还亮着。'],
+    diary: ['The journal points to an orange recorder by the south gate.', '手记里提到，乐园南门有一台橙色留言机。'],
+    driver: ['A truck blocks part of the road. The infected are closing in.', '卡车挡住了半条路，感染者正朝你走来。'],
+    memento: ['A cloth rabbit on the shelf brings back a neighbor’s story.', '架子上那只布兔子，让你想起一位邻居的故事。']
+  }
+  const renderShot = () => {
+    const device = $('.devices [aria-pressed=true]').dataset.device
+    const scene = $('.moments [aria-pressed=true]').dataset.shot
+    const lang = zh ? 'zh-Hans' : 'en-US'
+    const image = $('#shot')
+    image.width = device === 'Phone' ? 2868 : 2752
+    image.height = device === 'Phone' ? 1320 : 2064
+    const caption = captionsByScene[scene][zh ? 1 : 0]
+    $('#moment').textContent = caption
+    image.alt = (device === 'Phone' ? 'iPhone · ' : 'iPad · ') + caption
+    image.src = $('#full-shot').href = 'Screens/' + device + '-' + lang + '-' + scene + '.webp'
+  }
+  document.querySelectorAll('.moments button, .devices button').forEach(button => {
+    button.onclick = () => {
+      button.parentElement.querySelectorAll('button').forEach(sibling => sibling.setAttribute('aria-pressed', String(sibling === button)))
+      renderShot()
+    }
+  })
+  renderShot()
+
   const modal = $('dialog')
   const movie = $('video')
   const captions = $('#captions')

@@ -89,3 +89,29 @@ article p{line-height:1.82;color:var(--muted);max-width:63ch;font-size:1.08rem}
 
 .story .subtitle{display:block;color:var(--accent);font:600 .225em/1.15 system-ui,sans-serif;letter-spacing:.48em;padding-left:.25em;margin-top:.36em}
 @media(max-width:700px){.story .subtitle{font-size:.25em}}
+.actions,.shot-header,.devices,#gameplay figcaption{display:flex;align-items:center;gap:1.3rem;flex-wrap:wrap}
+.actions{margin:2.15rem 0 1.3rem;gap:1.5rem}
+.actions #watch{margin:0}
+.shots-link{font-weight:550;padding:.5rem 0;white-space:nowrap}
+#gameplay{padding:clamp(2rem,6vw,6rem) var(--side);background:linear-gradient(135deg,#0d2226,var(--ink))}
+.shot-header,#gameplay figcaption{justify-content:space-between}
+.shot-header h2{margin:.9rem 0 0;font-size:clamp(2.2rem,4.2vw,5rem);text-wrap:balance}
+.devices{gap:0;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.devices button{min-width:6rem;padding:.65rem 1rem;font-weight:600}
+.devices button[aria-pressed=true]{color:var(--ink);background:var(--accent)}
+.devices button:focus-visible{outline-offset:-4px;outline-color:currentColor}
+.shot-body{display:grid;grid-template-columns:minmax(14rem,1fr) 3fr;gap:clamp(2rem,5vw,7rem);margin-top:2.3rem;align-items:start}
+.moments button{display:flex;align-items:center;gap:1.2rem;padding:1.1rem .1rem;border-top:1px solid var(--line);width:100%;text-align:left;font-size:clamp(1rem,1.4vw,1.4rem);color:var(--muted)}
+.moments button[aria-pressed=true],.moments button:hover{color:var(--accent);border-color:currentColor}
+.moments small{letter-spacing:.1em;font:500 .78rem/1.2 monospace}
+#gameplay figure{margin:0;min-width:0}
+#shot{display:block;width:100%;height:auto;cursor:zoom-in;background:var(--ink)}
+#gameplay figcaption{gap:.8rem;font-size:.9rem;margin-top:.8rem;color:var(--muted)}
+#gameplay figcaption a{color:var(--accent);text-decoration:underline;text-underline-offset:.25em}
+@media(max-width:880px){
+  .shot-body{grid-template-columns:1fr;gap:1rem;margin-top:1.5rem}
+  .moments{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}
+  .moments button{width:auto;padding:.6rem 0;gap:.5rem;font-size:.95rem}
+  .actions{gap:.6rem 1rem;margin:1.55rem 0 1rem}
+  .shots-link{font-size:.88rem}
+}

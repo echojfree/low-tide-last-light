@@ -8,6 +8,13 @@
   <title data-zh="雾港余昼 · 第一人称生存游戏">Low Tide: Last Light · First-person survival</title>
   <meta name="description" content="Low Tide: Last Light is a first-person survival game in development for iPhone and iPad. Play solo in a coastal city, follow a child's trail and find a way to the lighthouse.">
   <link rel="icon" href="sun.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Low Tide: Last Light · 雾港余昼">
+  <meta property="og:description" content="A girl is still counting beneath a silent Ferris wheel. Trace her route through a coastal city on iPhone and iPad.">
+  <meta property="og:url" content="https://echojfree.github.io/low-tide-last-light/">
+  <meta property="og:image" content="https://echojfree.github.io/low-tide-last-light/Media/LowTide-LastBus-cover.png">
+  <meta property="og:image:alt" content="Last Bus, a Windows gameplay preview of Low Tide: Last Light">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="site.css">
   <script src="site.js" defer></script>
 </head>
@@ -33,11 +40,14 @@
       <p class="kicker" data-zh="第一人称单人生存">First-person survival</p>
       <h1 data-zh="雾港余昼">Low Tide<span class="subtitle">Last Light</span></h1>
       <p class="intro" data-zh="摩天轮停了，蓝色车厢里的小女孩还在数数。躲开街上的感染者，沿着她留下的线索，穿过这座海港。">A girl left a message beneath the Ferris wheel. Dodge the infected, find shelter and follow her trail across a city by the sea.</p>
+      <div class="actions">
       <a href="Media/LowTide-LastBus.mp4" id="watch" aria-haspopup="dialog">
         <svg width="16" height="18" viewBox="0 0 16 18" fill="currentColor" aria-hidden="true"><path d="M2 1 15 9 2 17Z"/></svg>
         <span data-zh="观看预告">Watch teaser</span><small>0:28</small>
       </a>
-      <p class="status" data-zh="iPhone 和 iPad 版开发中 · 免费，无内购">In development for iPhone and iPad · Free, no in-app purchases</p>
+      <a class="shots-link" href="#gameplay"><span data-zh="游戏截图">Screenshots</span> ↓</a>
+      </div>
+      <p class="status" data-zh="iPhone 和 iPad 版已提交审核 · 免费，无内购">Submitted for iPhone and iPad · Free, no in-app purchases</p>
       <p class="rating" data-zh="含惊悚情节和暴力场面 · 年龄分级因地区而异">Contains horror and violence · Age ratings vary by region</p>
     </section>
     <div class="foot">
@@ -52,6 +62,33 @@
       <span class="source"><span data-zh="Windows 开发版画面">Windows preview footage</span> · <a href="support.html#credits" data-zh="素材署名">Credits</a></span>
     </div>
   </main>
+  <section id="gameplay" aria-labelledby="gameplay-title">
+    <div class="shot-header">
+      <div>
+        <p class="kicker" data-zh="iOS 模拟器截图">iOS simulator screenshots</p>
+        <h2 id="gameplay-title" data-zh="望潮里的第一个傍晚">Your first evening in Harborview</h2>
+      </div>
+      <div class="devices" role="group" aria-label="Device" data-label="选择设备">
+        <button type="button" data-device="Phone" aria-pressed="true">iPhone</button>
+        <button type="button" data-device="Tablet" aria-pressed="false">iPad</button>
+      </div>
+    </div>
+    <div class="shot-body">
+      <div class="moments" role="group" aria-label="Scenes" data-label="选择场景">
+        <button type="button" data-shot="street" aria-pressed="true"><small>01</small><span data-zh="穿过十字路口">Cross the street</span></button>
+        <button type="button" data-shot="interior" aria-pressed="false"><small>02</small><span data-zh="走进 53 号">Step inside No. 53</span></button>
+        <button type="button" data-shot="diary" aria-pressed="false"><small>03</small><span data-zh="听一段留言">Follow a voice</span></button>
+        <button type="button" data-shot="driver" aria-pressed="false"><small>04</small><span data-zh="驶过长街">Take the wheel</span></button>
+        <button type="button" data-shot="memento" aria-pressed="false"><small>05</small><span data-zh="寻找邻里的回信">Find a reply</span></button>
+      </div>
+      <figure>
+        <a id="full-shot" href="Screens/Phone-en-US-street.webp" target="_blank" rel="noopener">
+          <img id="shot" width="2868" height="1320" loading="lazy" src="Screens/Phone-en-US-street.webp" alt="Crosswalk at sunset in Harborview">
+        </a>
+        <figcaption><span aria-live="polite" id="moment">A bicycle waits across the road. Smoke rises ahead.</span><a href="support.html#credits" data-zh="素材署名">Credits</a></figcaption>
+      </figure>
+    </div>
+  </section>
   <dialog aria-labelledby="trailer-title">
     <div class="player-bar">
       <h2 id="trailer-title" data-zh="末班车 · 游戏预告">Last Bus · Gameplay teaser</h2>
