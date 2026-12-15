@@ -1,0 +1,177 @@
+雾港余昼  /  LOW TIDE
+素材署名与授权信息  /  ART AND LICENSES
+
+城市布局、建筑、地标、情节、屏幕文字、美术标志、第一人称手部、声音与配乐为本项目制作。
+下列第三方资源保留各自版权和授权。原作者未参与或背书本作。
+
+3D models and character animations by Vinish.Dev (https://vinish.dev/)
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+每项资源均列出原始模型和作品集页面。几何体经过转换、精简、分级、尺寸和坐标校正。
+骨骼动作被重新采样，部分模型使用动态变形。材质经重新调色、图层打包和压缩。
+Adapted for real-time rendering through format conversion, mesh reduction, LOD generation,
+animation resampling, pose blending, scale and coordinate changes, material adjustments,
+weathering effects, texture array packing and compression. Some assets are combined in scenes.
+
+Bathroom   /   https://vinish.dev/free-3d-models/bathroom
+  “Shower Enclosure” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/bathroom/shower-enclosure.glb
+  “Toilet” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/bathroom/toilet.glb
+  “Towel Rail” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/bathroom/towel-rail.glb
+  “Vanity Basin” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/bathroom/vanity-basin.glb
+
+Bicycles   /   https://vinish.dev/free-3d-models/bicycles
+  “City Bike” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/bicycles/city-bike.glb
+  “Mountain Bike” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/bicycles/mountain-bike.glb
+
+Emergency Vehicles   /   https://vinish.dev/free-3d-models/emergency-vehicles
+  “Ambulance” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/emergency/ambulance.glb
+  “Fire Engine” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/emergency/fire-engine.glb
+  “Police Car” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/emergency/police-car.glb
+
+Food   /   https://vinish.dev/free-3d-models/food
+  “Bread” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/food/bread.glb
+  “Fruit Set” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/food/fruit-set.glb
+
+Furniture   /   https://vinish.dev/free-3d-models/furniture
+  “Armchair” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/furniture/armchair.glb
+  “Bookshelf” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/furniture/bookshelf.glb
+  “Coffee Table” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/furniture/coffee-table.glb
+  “Dining Chair” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/furniture/dining-chair.glb
+  “Dining Table” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/furniture/dining-table.glb
+  “Double Bed” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/furniture/double-bed.glb
+  “Floor Lamp” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/furniture/floor-lamp.glb
+  “Sofa” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/furniture/sofa.glb
+  “Wardrobe” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/furniture/wardrobe.glb
+
+Hospital Room   /   https://vinish.dev/free-3d-models/hospital-room
+  “Hospital Bed” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/hospital-room/hospital-bed.glb
+  “Patient Monitor” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/hospital-room/patient-monitor.glb
+  “Privacy Curtain” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/hospital-room/privacy-curtain.glb
+  “Wheelchair” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/hospital-room/wheelchair.glb
+
+Kitchen   /   https://vinish.dev/free-3d-models/kitchen
+  “Base Cabinet” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/kitchen/base-cabinet.glb
+  “Cooker Hood” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/kitchen/cooker-hood.glb
+  “Cookware” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/kitchen/cookware.glb
+  “Fridge Freezer” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/kitchen/fridge-freezer.glb
+  “Microwave” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/kitchen/microwave.glb
+  “Range Cooker” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/kitchen/range-cooker.glb
+  “Sink Unit” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/kitchen/sink-unit.glb
+  “Wall Cabinet” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/kitchen/wall-cabinet.glb
+  “Washing Machine” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/kitchen/washing-machine.glb
+
+Lamps   /   https://vinish.dev/free-3d-models/lamps
+  “Storm Lantern” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/lamps/storm-lantern.glb
+  “Table Lamp” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/lamps/table-lamp.glb
+
+Realistic Cars   /   https://vinish.dev/free-3d-models/realistic-cars
+  “Boxy Off Roader” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/realistic-cars/boxy-off-roader.glb
+  “Executive Sedan” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/realistic-cars/executive-sedan.glb
+  “Hot Hatchback” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/realistic-cars/hot-hatchback.glb
+  “Sport Sedan” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/realistic-cars/sport-sedan.glb
+
+Street Props   /   https://vinish.dev/free-3d-models/street-props
+  “Bus Stop” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/street/bus-stop.glb
+  “Dumpster” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/street/dumpster.glb
+  “Road Works Sign” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/street/road-works-sign.glb
+  “Utility Pole” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/street/utility-pole.glb
+  “Vending Machine” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/street/vending-machine.glb
+  “Wheelie Bin” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/street/wheelie-bin.glb
+
+Trucks   /   https://vinish.dev/free-3d-models/trucks
+  “Box Truck” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/trucks/box-truck.glb
+  “Garbage Truck” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/trucks/garbage-truck.glb
+  “Recovery Truck” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/trucks/recovery-truck.glb
+  “Tractor Unit” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/trucks/tractor-unit.glb
+
+War Zone   /   https://vinish.dev/free-3d-models/war-zone
+  “Bombed Ruin” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/war-zone/bombed-ruin.glb
+  “Sandbag Position” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/war-zone/sandbag-position.glb
+  “Shell Crater” by Vinish.Dev (CC BY 4.0)  https://models.vinish.dev/war-zone/shell-crater.glb
+
+Zombies   /   https://vinish.dev/free-3d-models/zombies
+  “Zombie Brute” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/zombies/zombie-brute.glb
+  “Zombie Office Worker” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/zombies/zombie-office-worker.glb
+  “Zombie Rotten” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/zombies/zombie-rotten.glb
+  “Zombie Runner” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/zombies/zombie-runner.glb
+  “Zombie Walker” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/zombies/zombie-walker.glb
+  “Zombie Woman” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/zombies/zombie-woman.glb
+  “Zombie Worker” by Vinish.Dev (CC BY 4.0)  https://vinish-models.pages.dev/zombies/zombie-worker.glb
+
+Poly Haven and the individual creators listed below. All Poly Haven assets are CC0 1.0.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Models, scanned materials and skies were resized, converted, re-lit or channel-packed.
+
+MODELS
+  Cardboard Box 01  /  Rahul Chaudhary  https://polyhaven.com/a/cardboard_box_01
+  Concrete Road Barrier 02  /  Amal Kumar  https://polyhaven.com/a/concrete_road_barrier_02
+  Covered Car  /  MP  https://polyhaven.com/a/covered_car
+  Dead Tree Trunk 02  /  Jenelle van Heerden, Rico Cilliers  https://polyhaven.com/a/dead_tree_trunk_02
+  Drawer Cabinet  /  Ulan Cabanilla  https://polyhaven.com/a/drawer_cabinet
+  Fire Hydrant  /  Gonçalo Felício  https://polyhaven.com/a/fire_hydrant
+  Grass Medium 01  /  Rob Tuytel, Rico Cilliers  https://polyhaven.com/a/grass_medium_01
+  Industrial Pipe Lamp  /  Mateusz Sadek  https://polyhaven.com/a/industrial_pipe_lamp
+  Industrial Wall Lamp  /  Kuutti Siitonen  https://polyhaven.com/a/industrial_wall_lamp
+  Jacaranda Tree  /  Rob Tuytel, Rico Cilliers  https://polyhaven.com/a/jacaranda_tree
+  Metal Trash Can  /  GurJas Studios  https://polyhaven.com/a/metal_trash_can
+  Nettle Plant  /  Rob Tuytel, Rico Cilliers  https://polyhaven.com/a/nettle_plant
+  Painted Wooden Bench  /  Kirill Sannikov  https://polyhaven.com/a/painted_wooden_bench
+  Periwinkle Plant  /  Amal Kumar  https://polyhaven.com/a/periwinkle_plant
+  Pine Tree 01  /  Rob Tuytel, Rico Cilliers  https://polyhaven.com/a/pine_tree_01
+  Plastic Crate 01  /  PierreB3D  https://polyhaven.com/a/plastic_crate_01
+  Potted Plant 01  /  Rico Cilliers  https://polyhaven.com/a/potted_plant_01
+  Sofa 03  /  Fran Calvente  https://polyhaven.com/a/sofa_03
+  Street Lamp 01  /  Josh Dean  https://polyhaven.com/a/street_lamp_01
+  Street Lamp 02  /  Josh Dean  https://polyhaven.com/a/street_lamp_02
+  Trashbag  /  Benny Weimer  https://polyhaven.com/a/trashbag
+  Tree Small 02  /  Rico Cilliers  https://polyhaven.com/a/tree_small_02
+  Wooden Crate 01  /  James Ray Cock  https://polyhaven.com/a/wooden_crate_01
+
+TEXTURES
+  Asphalt 01  /  Dario Barresi, Charlotte Baglioni  https://polyhaven.com/a/asphalt_01
+  Asphalt 05  /  Amal Kumar  https://polyhaven.com/a/asphalt_05
+  Blue Floor Tiles 01  /  Rob Tuytel  https://polyhaven.com/a/blue_floor_tiles_01
+  Blue Plaster Weathered  /  Amal Kumar  https://polyhaven.com/a/blue_plaster_weathered
+  Broken Brick Wall  /  Amal Kumar  https://polyhaven.com/a/broken_brick_wall
+  Brown Mud Leaves 01  /  Rob Tuytel  https://polyhaven.com/a/brown_mud_leaves_01
+  Concrete Debris  /  Amal Kumar  https://polyhaven.com/a/concrete_debris
+  Concrete Floor Damaged 01  /  Rob Tuytel  https://polyhaven.com/a/concrete_floor_damaged_01
+  Concrete Pavement 03  /  Charlotte Baglioni  https://polyhaven.com/a/concrete_pavement_03
+  Concrete Slab Wall 02  /  Amal Kumar  https://polyhaven.com/a/concrete_slab_wall_02
+  Concrete Wall 005  /  Dario Barresi, Dimitrios Savva  https://polyhaven.com/a/concrete_wall_005
+  Dirty Tiles  /  Matterfield, Jenelle van Heerden  https://polyhaven.com/a/dirty_tiles
+  Dry Decay Leaves  /  Amal Kumar  https://polyhaven.com/a/dry_decay_leaves
+  Grass Ground  /  Charlotte Baglioni  https://polyhaven.com/a/grass_ground
+  Grey Roof Tiles 02  /  Rob Tuytel  https://polyhaven.com/a/grey_roof_tiles_02
+  Leaf Scattered Gravel  /  Dimitrios Savva  https://polyhaven.com/a/leaf_scattered_gravel
+  Old Wooden Floor 02  /  Charlotte Baglioni, Jenelle van Heerden  https://polyhaven.com/a/old_wooden_floor_02
+  Overgrown Concrete Pavers  /  Dimitrios Savva  https://polyhaven.com/a/overgrown_concrete_pavers
+  Painted Worn Brick  /  Dimitrios Savva  https://polyhaven.com/a/painted_worn_brick
+  Plywood  /  Rob Tuytel  https://polyhaven.com/a/plywood
+  Red Brick Plaster Patch 02  /  Rob Tuytel  https://polyhaven.com/a/red_brick_plaster_patch_02
+  Red Bricks 04  /  Rob Tuytel  https://polyhaven.com/a/red_bricks_04
+  Road Damaged 2  /  Dimitrios Savva  https://polyhaven.com/a/road_damaged_2
+  Rough Plaster Brick 04  /  Rob Tuytel  https://polyhaven.com/a/rough_plaster_brick_04
+  Rusted Shutter  /  Dimitrios Savva  https://polyhaven.com/a/rusted_shutter
+  Rusty Corrugated Iron  /  Charlotte Baglioni  https://polyhaven.com/a/rusty_corrugated_iron
+  Rusty Metal 04  /  Amal Kumar  https://polyhaven.com/a/rusty_metal_04
+  Rusty Painted Metal  /  Amal Kumar  https://polyhaven.com/a/rusty_painted_metal
+  Weathered Plank Siding  /  Dimitrios Savva  https://polyhaven.com/a/weathered_plank_siding
+  Weathered Planks  /  Dario Barresi, Dimitrios Savva  https://polyhaven.com/a/weathered_planks
+  White Plaster 02  /  Rob Tuytel  https://polyhaven.com/a/white_plaster_02
+  Wood Peeling Paint Weathered  /  Rob Tuytel, Dimitrios Savva  https://polyhaven.com/a/wood_peeling_paint_weathered
+  Worn Cracked Plaster  /  Amal Kumar  https://polyhaven.com/a/worn_cracked_plaster
+  Worn Tile Floor  /  Dimitrios Savva  https://polyhaven.com/a/worn_tile_floor
+
+HDRIS
+  Industrial Sunset (Pure Sky)  /  Jarod Guest, Sergej Majboroda  https://polyhaven.com/a/industrial_sunset_puresky
+  Kloppenheim 02 (Pure Sky)  /  Greg Zaal, Jarod Guest  https://polyhaven.com/a/kloppenheim_02_puresky
+  Qwantani Night (Pure Sky)  /  Greg Zaal, Jarod Guest  https://polyhaven.com/a/qwantani_night_puresky
+
+Typeface subsets were rasterized into a signed distance field atlas for this game.
+Full SIL Open Font License 1.1 texts and copyright notices are in the accompanying files.
+
+Noto Sans SC    https://github.com/google/fonts/tree/main/ofl/notosanssc
+Noto Serif SC   https://github.com/google/fonts/tree/main/ofl/notoserifsc
+Barlow Condensed    https://github.com/google/fonts/tree/main/ofl/barlowcondensed

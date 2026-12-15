@@ -5,7 +5,9 @@ if (zh) {
   document.documentElement.lang = 'zh-Hans'
   document.querySelectorAll('[data-zh]').forEach(node => { node.textContent = node.dataset.zh })
   document.querySelectorAll('[data-label]').forEach(node => { node.setAttribute('aria-label', node.dataset.label) })
-  document.querySelectorAll('a[href$=".html"]').forEach(link => { link.search = '?lang=zh-Hans' })
+  document.querySelectorAll('a[href*=".html"]').forEach(link => {
+    if (link.origin === location.origin && link.pathname.endsWith('.html')) link.search = '?lang=zh-Hans'
+  })
   $('.locale').href = location.pathname.split('/').pop() || 'index.html'
   $('.locale').hreflang = 'en'
 }
